@@ -1,0 +1,118 @@
+/* قالب مشترک صفحه‌های عمومی (UI-11): موبایل‌محور، عرض ثابت، سربرگ و پانویس یکسان */
+:root {
+  --brand: #1ca4df;
+  --brand-dark: #0a77a8;
+  --ink: #1d2b36;
+  --soft: #5b6b78;
+  --line: #dde6ec;
+  --bg: #f5f9fc;
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: IRANSans, Tahoma, Arial, sans-serif !important;
+  background: var(--bg);
+  color: var(--ink);
+  padding-top: 3.6rem !important;      /* ارتفاع منوی ثابت */
+  font-size: 15px;
+  line-height: 1.8;
+  overflow-x: hidden;
+}
+@media (min-width: 768px) { body { font-size: 16px; padding-top: 4rem !important; } }
+
+/* ----- عرض ثابت ----- */
+.site-container { width: 100%; max-width: 980px; padding-left: 14px; padding-right: 14px; margin: 0 auto; }
+.site-container.wide { max-width: 1180px; }
+.site-main { min-height: 70vh; padding: 14px 0 28px; }
+.page-col { width: 100%; }
+
+/* ----- منو ----- */
+.site-nav { background: linear-gradient(90deg, #0f8fc6, #1ca4df) !important; box-shadow: 0 2px 8px rgba(0,0,0,.15); padding: .35rem 0; }
+.site-nav .nav-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+.site-nav .navbar-brand { display: flex; align-items: center; color: #fff !important; font-weight: bold; font-size: 1.05rem; margin: 0; padding: 0; }
+.site-nav .navbar-brand img { margin-left: 8px; border-radius: 8px; background: #fff; padding: 2px; }
+.site-nav .nav-link { color: rgba(255,255,255,.92) !important; font-size: 14px; font-weight: 600; padding: .55rem .75rem !important; border-radius: 6px; }
+.site-nav .nav-link:hover, .site-nav .nav-link:focus { color: #fff !important; background: rgba(255,255,255,.16); }
+.site-nav .active > .nav-link { background: rgba(255,255,255,.22); color: #fff !important; }
+.site-nav .nav-bot { background: #fff; color: var(--brand-dark) !important; }
+.site-nav .nav-bot:hover { background: #eaf6fc; color: var(--brand-dark) !important; }
+.site-nav .navbar-toggler { border-color: rgba(255,255,255,.5); }
+.site-nav .dropdown-menu { text-align: right; border-radius: 10px; border: 1px solid var(--line); }
+.site-nav .dropdown-item { font-size: 14px; color: var(--ink) !important; }
+.site-nav .dropdown-item:hover { background: #eaf6fc; }
+.nav-new { font-size: 10px; vertical-align: middle; }
+@media (max-width: 767.98px) {
+  .site-nav .navbar-collapse { background: rgba(0,0,0,.12); border-radius: 10px; margin-top: 8px; padding: 6px; }
+  .site-nav .nav-bot { margin-top: 4px; text-align: center; }
+}
+@media (max-width: 400px) { .brand-text { display: none; } }
+
+/* ----- نوار تازه‌ها ----- */
+.whatsnew { background: #fff7d6; border-bottom: 1px solid #f0dc8a; font-size: 14px; }
+.whatsnew .container { position: relative; padding-top: 6px; padding-bottom: 6px; padding-left: 34px; }
+.whatsnew a { color: #6b5200 !important; font-weight: 600; }
+.whatsnew .close { position: absolute; left: 12px; top: 2px; font-size: 1.4rem; }
+
+/* ----- عنوان و متن ----- */
+.main-heading { font-size: 1.45rem !important; color: var(--brand-dark); font-weight: 700; margin: 8px 0 14px; text-align: center; }
+@media (min-width: 768px) { .main-heading { font-size: 1.8rem !important; } }
+.page-col h2 { font-size: 1.2rem; }
+.page-col p { text-align: justify; }
+.page-col a:not(.btn):not(.nav-link):not(.dropdown-item) { color: var(--brand-dark); }
+.page-col a:not(.btn):not(.nav-link):hover { color: #07587d !important; text-decoration: underline; }
+.page-col a.btn:hover { color: #fff !important; }
+.page-col a.btn-outline-primary:hover, .page-col a.btn-outline-success:hover { color: #fff !important; }
+
+/* ----- کارت‌ها و فرم‌ها ----- */
+.card { border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 1px 4px rgba(20,60,90,.06); overflow: hidden; }
+.card-header { background: #eef6fb; border-bottom: 1px solid var(--line); font-weight: 600; }
+.form-control { border-radius: 8px; font-size: 16px; }   /* 16px: جلوگیری از بزرگ‌نمایی خودکار iOS */
+.btn { border-radius: 8px; }
+.btn-lg-touch { padding: .7rem 1rem; font-size: 1.05rem; }
+.table-responsive-sm { overflow-x: auto; }
+
+/* ----- پانویس ----- */
+.site-footer { background: #1f2d38; color: #c7d3dc; padding: 22px 0 10px; margin-top: 10px; }
+.site-footer a { color: #8fd3f2 !important; }
+.site-footer a:hover { color: #fff !important; text-decoration: underline; }
+.site-footer ul li { padding: 1px 0; }
+.site-footer .copyright { border-top: 1px solid rgba(255,255,255,.12); padding-top: 8px; margin-top: 4px; color: #90a2af; }
+
+/* ----- صفحه‌ی اول ----- */
+.page-col .hero-sub { text-align: center; color: var(--soft); margin-bottom: 14px; }
+.tool-card .card-body { padding: 14px; }
+.example-chips { margin-top: 8px; }
+.example-chips .chip { display: inline-block; border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 2px 12px; font-size: 13px; margin: 2px; cursor: pointer; color: var(--brand-dark); }
+.example-chips .chip:hover { background: #eaf6fc; }
+.home-stats .stat-card { background: #fff; border: 1px solid var(--line); border-radius: 12px; text-align: center; padding: 10px 6px; height: 100%; }
+.home-stats .num { font-size: 1.5rem; font-weight: 700; color: var(--brand-dark); line-height: 1.3; }
+.home-stats .lbl { font-size: 12px; color: var(--soft); }
+.news-card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px; height: 100%; }
+.news-card .date { font-size: 12px; color: var(--soft); }
+.news-card h3 { font-size: 1rem; margin: 2px 0 6px; }
+.news-card h3 a { color: var(--ink) !important; }
+.cta-strip { background: linear-gradient(90deg, #e3f4fc, #f0f9ff); border: 1px solid #c8e6f4; border-radius: 12px; padding: 14px; text-align: center; }
+.section-title { font-size: 1.1rem; font-weight: 700; margin: 22px 0 10px; color: var(--ink); }
+
+/* ----- صفحه‌ی وزن ----- */
+.meter-hero { text-align: center; }
+.meter-hero .sym { direction: ltr; font-family: monospace; letter-spacing: 3px; font-size: 1.1rem; color: var(--soft); }
+.meter-example { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px; text-align: center; margin-bottom: 8px; }
+
+/* جدول‌ها روی موبایل افقی اسکرول شوند */
+.page-col table { max-width: 100%; }
+@media (max-width: 767.98px) {
+  .page-col .table { display: block; overflow-x: auto; white-space: normal; }
+}
+
+/* صفحه‌ی اخبار: جایگزین پس‌زمینه‌ی آبی پرزرق‌وبرق قدیمی */
+.page-col .news { background: #fff !important; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); margin-right: 0 !important; margin-left: 0 !important; }
+.page-col .news .news-titr { color: var(--ink) !important; }
+.page-col .news .news-introtext, .page-col .news .news-introtext a { color: var(--ink) !important; }
+.page-col .news .news-introtext a { color: var(--brand-dark) !important; text-decoration: underline; }
+
+/* دکمه‌ی پخش ریتم (UI-12) */
+.rp-btn { border: 1px solid #28a745; background: #fff; color: #218838; border-radius: 14px; padding: 1px 12px; font-size: 13px; cursor: pointer; margin: 4px 6px; }
+.rp-btn:hover, .rp-btn.rp-playing { background: #28a745; color: #fff; }
+.rp-on { background: #ffe08a !important; color: #222 !important; border-radius: 4px; }
+.rp-s { display: inline-block; }
+.sym-line { direction: ltr; font-family: monospace; letter-spacing: 3px; color: var(--soft); }

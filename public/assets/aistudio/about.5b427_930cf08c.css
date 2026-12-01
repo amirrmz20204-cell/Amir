@@ -1,0 +1,5 @@
+/* صفحه‌ی درباره */
+.about-features .feat { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; height: 100%; }
+.about-features .feat h3 { font-size: 1rem; color: var(--brand-dark); margin: 0 0 4px; font-weight: 700; }
+.about-features .feat p { margin: 0; font-size: 14px; color: var(--ink); text-align: justify; }
+.about-note { background: #fff7d6; border: 1px solid #f0dc8a; border-radius: 10px; padding: 10px 14px; }

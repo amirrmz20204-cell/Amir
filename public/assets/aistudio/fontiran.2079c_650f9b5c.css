@@ -1,0 +1,84 @@
+﻿/**
+*
+*	Name:			IRAN Sans-Serif Font
+*	Version:		5.0
+*	Author:			Moslem Ebrahimi (moslemebrahimi.com)
+*	Created on:		Dec 25, 2012
+*	Updated on:		Sep 01, 2017
+*	Website:		             http://fontiran.com
+*	Copyright:		Commercial/Proprietary Software
+--------------------------------------------------------------------------------------
+فونت های ایران سن سریف یک نرم افزار مالکیتی محسوب می شود. جهت آگاهی از قوانین استفاده از این فونت ها لطفا به وب سایت (فونت ایران دات کام) مراجعه نمایید
+--------------------------------------------------------------------------------------
+IRAN Sans-serif fonts are considered a proprietary software. To gain information about the laws regarding the use of these fonts, please visit www.fontiran.com
+--------------------------------------------------------------------------------------
+This set of fonts are used in this project under the license: (.....)
+--------------------------------------------------------------------------------------
+*
+**/
+@font-face {
+	font-family: IRANSans;
+	font-style: normal;
+	font-weight: 900;
+	font-display: swap;
+	src: url("../fonts/IRANSansWeb_Black.2d877.eot");
+	src: url("../fonts/IRANSansWeb_Black.2d877.eot") format('embedded-opentype'),  /* IE6-8 */
+		 url("../fonts/IRANSansWeb_Black.f4614.woff2") format('woff2'),  /* FF39+,Chrome36+, Opera24+*/
+		 url("../fonts/IRANSansWeb_Black.c5a1f.woff") format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+		 url("../fonts/IRANSansWeb_Black.ac86e.ttf") format('truetype');
+}
+@font-face {
+	font-family: IRANSans;
+	font-style: normal;
+	font-weight: bold;
+	font-display: swap;
+	src: url("../fonts/IRANSansWeb_Bold.2d877.eot");
+	src: url("../fonts/IRANSansWeb_Bold.2d877.eot") format('embedded-opentype'),  /* IE6-8 */
+		 url("../fonts/IRANSansWeb_Bold.f4614.woff2") format('woff2'),  /* FF39+,Chrome36+, Opera24+*/
+		 url("../fonts/IRANSansWeb_Bold.c5a1f.woff") format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+		 url("../fonts/IRANSansWeb_Bold.ac86e.ttf") format('truetype');
+}
+@font-face {
+	font-family: IRANSans;
+	font-style: normal;
+	font-weight: 500;
+	font-display: swap;
+	src: url("../fonts/IRANSansWeb_Medium.2d877.eot");
+	src: url("../fonts/IRANSansWeb_Medium.2d877.eot") format('embedded-opentype'),  /* IE6-8 */
+		 url("../fonts/IRANSansWeb_Medium.f4614.woff2") format('woff2'),  /* FF39+,Chrome36+, Opera24+*/
+		 url("../fonts/IRANSansWeb_Medium.c5a1f.woff") format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+		 url("../fonts/IRANSansWeb_Medium.ac86e.ttf") format('truetype');
+}
+@font-face {
+	font-family: IRANSans;
+	font-style: normal;
+	font-weight: 300;
+	font-display: swap;
+	src: url("../fonts/IRANSansWeb_Light.2d877.eot");
+	src: url("../fonts/IRANSansWeb_Light.2d877.eot") format('embedded-opentype'),  /* IE6-8 */
+		 url("../fonts/IRANSansWeb_Light.f4614.woff2") format('woff2'),  /* FF39+,Chrome36+, Opera24+*/
+		 url("../fonts/IRANSansWeb_Light.c5a1f.woff") format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+		 url("../fonts/IRANSansWeb_Light.ac86e.ttf") format('truetype');
+}
+@font-face {
+	font-family: IRANSans;
+	font-style: normal;
+	font-weight: 200;
+	font-display: swap;
+	src: url("../fonts/IRANSansWeb_UltraLight.2d877.eot");
+	src: url("../fonts/IRANSansWeb_UltraLight.2d877.eot") format('embedded-opentype'),  /* IE6-8 */
+		 url("../fonts/IRANSansWeb_UltraLight.f4614.woff2") format('woff2'),  /* FF39+,Chrome36+, Opera24+*/
+		 url("../fonts/IRANSansWeb_UltraLight.c5a1f.woff") format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+		 url("../fonts/IRANSansWeb_UltraLight.ac86e.ttf") format('truetype');
+}
+@font-face {
+	font-family: IRANSans;
+	font-style: normal;
+	font-weight: normal;
+	font-display: swap;
+	src: url("../fonts/IRANSansWeb.2d877.eot");
+	src: url("../fonts/IRANSansWeb.2d877.eot") format('embedded-opentype'),  /* IE6-8 */
+		 url("../fonts/IRANSansWeb.f4614.woff2") format('woff2'),  /* FF39+,Chrome36+, Opera24+*/
+		 url("../fonts/IRANSansWeb.c5a1f.woff") format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+		 url("../fonts/IRANSansWeb.ac86e.ttf") format('truetype');
+}
